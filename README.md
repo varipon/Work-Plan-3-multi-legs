@@ -1,6 +1,8 @@
 # Work Plan 3 — Biomechanical Simulation of Multi-Legs
 
-Part of the **VARIPON / BFEA (Bio-inspired Formula-based Evolutionary Automaton)** project: multi-legged quadrupedal, hexapod, and myriapod locomotion synthesized purely from linear constant-velocity crank inputs and phase-delayed linkage chains.
+> *From a single universal rotation, life’s voluntary motion emerges.*
+
+Part of the **VARIPON / BFEA (Bio-inspired Formula-based Emergent Automaton)** project: multi-legged quadrupedal, hexapod, and myriapod locomotion synthesized purely from linear constant-velocity crank inputs and phase-delayed linkage chains.
 
 [✦ Open Holistic BFEA Cosmos & Interactive Formula Viewer](https://varipon.github.io/bfea-viewer/)
 
